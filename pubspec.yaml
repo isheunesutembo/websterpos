@@ -1,0 +1,48 @@
+name: media_pos
+description: POS app for small media enterprises - barcode scanning, inventory & sales management
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+
+  # Backend
+  supabase_flutter: ^2.3.4
+
+  # Navigation
+  go_router: ^13.1.0
+
+  # Barcode Scanning
+  mobile_scanner: ^7.0.0
+
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.3.3
+  shared_preferences: ^2.2.2
+
+  # Printing
+  print_bluetooth_thermal: ^1.1.0
+
+  # UI
+  fl_chart: ^0.66.2
+  badges: ^3.1.2
+  cached_network_image: ^3.3.1
+  flutter_local_notifications: ^18.0.0
+  image_picker: ^1.0.7
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
